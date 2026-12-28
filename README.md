@@ -203,3 +203,9 @@ To automatically sync and update regulated electricity network tariffs, system c
 ## 📄 License
 
 Distributed under the GNU General Public License v3.0 (GPLv3). See [LICENSE](LICENSE) for details.
+
+---
+
+## 🙏 Credits
+
+This project was created with the support of **Antigravity** (Google DeepMind).
